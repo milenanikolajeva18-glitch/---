@@ -530,15 +530,20 @@
 
   function updateBossHpDisplay() {
     var container = document.getElementById('boss-hp-container');
+    var labelEl = document.getElementById('boss-hp-label');
+    var currentHp = State.getBossHp();
+
+    if (labelEl) {
+      labelEl.textContent = 'HP Босса: ' + currentHp + '/5';
+    }
     if (!container) return;
 
-    var currentHp = State.getBossHp();
     var heartsHtml = '';
     for (var i = 1; i <= 5; i++) {
       if (i <= currentHp) {
-        heartsHtml += '<span class="boss-hp-heart">💜</span>';
+        heartsHtml += '<span class="boss-hp-heart">💎</span>';
       } else {
-        heartsHtml += '<span class="boss-hp-heart empty">🖤</span>';
+        heartsHtml += '<span class="boss-hp-heart empty">💠</span>';
       }
     }
     container.innerHTML = heartsHtml;
@@ -1013,7 +1018,8 @@
           chip.classList.add('selected');
         }
 
-        if (selectedChips.length > 0) {
+        var requiredCount = Array.isArray(q.correctAnswer) ? q.correctAnswer.length : 2;
+        if (selectedChips.length >= requiredCount) {
           verifyBtn.removeAttribute('disabled');
           verifyBtn.style.opacity = '1';
         } else {
@@ -2061,6 +2067,7 @@
       });
     }
 
+    syncAudioControlsUI();
     openModal('modal-settings');
   }
 
@@ -2183,6 +2190,13 @@
       });
     }
 
+    var catalogBtnSound = document.getElementById('catalog-btn-sound');
+    if (catalogBtnSound) {
+      catalogBtnSound.addEventListener('click', function() {
+        toggleMute();
+      });
+    }
+
     var filterBtns = document.querySelectorAll('.catalog-filter-btn');
     filterBtns.forEach(function(btn) {
       btn.addEventListener('click', function() {
@@ -2205,6 +2219,7 @@
     var gameBtnPause = document.getElementById('game-btn-pause');
     if (gameBtnPause) {
       gameBtnPause.addEventListener('click', function() {
+        syncAudioControlsUI();
         openModal('modal-pause');
       });
     }
@@ -2338,11 +2353,46 @@
     var pauseToggleMusic = document.getElementById('pause-toggle-music');
     if (pauseToggleMusic) {
       pauseToggleMusic.addEventListener('click', function() {
-        if (Audio && Audio.isMusicPlaying()) {
-          Audio.stopMusic();
-        } else if (Audio) {
-          Audio.startMusic();
+        var raw = State._getRawState();
+        var currentlyOn = !raw.settings.isMuted && !raw.settings.isMusicMuted && (raw.settings.musicVolume > 0);
+        if (currentlyOn) {
+          State.updateSettings({ isMusicMuted: true });
+          if (Audio) {
+            Audio.stopMusic();
+            Audio.setMusicVolume(0);
+          }
+        } else {
+          var restoredVol = raw.settings.musicVolume > 0 ? raw.settings.musicVolume : 0.6;
+          State.updateSettings({ isMuted: false, isMusicMuted: false, musicVolume: restoredVol });
+          if (Audio) {
+            Audio.setMuted(false);
+            Audio.setMusicVolume(restoredVol);
+            Audio.startMusic();
+          }
         }
+        if (Audio && !State._getRawState().settings.isSfxMuted) Audio.playSFX('click');
+        syncAudioControlsUI();
+      });
+    }
+
+    var pauseToggleSfx = document.getElementById('pause-toggle-sfx');
+    if (pauseToggleSfx) {
+      pauseToggleSfx.addEventListener('click', function() {
+        var raw = State._getRawState();
+        var currentlyOn = !raw.settings.isMuted && !raw.settings.isSfxMuted && (raw.settings.sfxVolume > 0);
+        if (currentlyOn) {
+          State.updateSettings({ isSfxMuted: true });
+          if (Audio) Audio.setSoundVolume(0);
+        } else {
+          var restoredVol = raw.settings.sfxVolume > 0 ? raw.settings.sfxVolume : 0.8;
+          State.updateSettings({ isMuted: false, isSfxMuted: false, sfxVolume: restoredVol });
+          if (Audio) {
+            Audio.setMuted(false);
+            Audio.setSoundVolume(restoredVol);
+            Audio.playSFX('click');
+          }
+        }
+        syncAudioControlsUI();
       });
     }
 
@@ -2352,7 +2402,8 @@
       sfxSlider.addEventListener('input', function() {
         var v = parseFloat(sfxSlider.value);
         if (Audio) Audio.setSoundVolume(v);
-        State.updateSettings({ sfxVolume: v });
+        State.updateSettings({ sfxVolume: v, isSfxMuted: v <= 0 });
+        syncAudioControlsUI();
       });
     }
 
@@ -2360,8 +2411,24 @@
     if (bgmSlider) {
       bgmSlider.addEventListener('input', function() {
         var v = parseFloat(bgmSlider.value);
-        if (Audio) Audio.setMusicVolume(v);
-        State.updateSettings({ musicVolume: v });
+        var raw = State._getRawState();
+        if (Audio) {
+          Audio.setMusicVolume(v);
+          if (v > 0 && !raw.settings.isMuted && !Audio.isMusicPlaying()) {
+            Audio.startMusic();
+          } else if (v <= 0 && Audio.isMusicPlaying()) {
+            Audio.stopMusic();
+          }
+        }
+        State.updateSettings({ musicVolume: v, isMusicMuted: v <= 0 });
+        syncAudioControlsUI();
+      });
+    }
+
+    var settingBtnMute = document.getElementById('setting-btn-mute');
+    if (settingBtnMute) {
+      settingBtnMute.addEventListener('click', function() {
+        toggleMute();
       });
     }
 
@@ -2372,18 +2439,20 @@
         el.addEventListener('click', function() {
           var nameInput = document.getElementById('setting-player-name');
           if (nameInput) State.updatePlayer(nameInput.value);
+          var raw = State._getRawState();
           if (sfxSlider) {
             var sv = parseFloat(sfxSlider.value);
-            if (Audio) Audio.setSoundVolume(sv);
+            if (Audio) Audio.setSoundVolume(raw.settings.isSfxMuted ? 0 : sv);
             State.updateSettings({ sfxVolume: sv });
           }
           if (bgmSlider) {
             var mv = parseFloat(bgmSlider.value);
-            if (Audio) Audio.setMusicVolume(mv);
+            if (Audio) Audio.setMusicVolume(raw.settings.isMusicMuted ? 0 : mv);
             State.updateSettings({ musicVolume: mv });
           }
           closeModal('modal-settings');
           updateHubView();
+          syncAudioControlsUI();
         });
       }
     });
@@ -2473,30 +2542,100 @@
       updateGlobalHUD();
     });
 
-    // Start background chiptune music on first user click
+    // Start background chiptune music on first user click (unless muted)
     var startMusicOnce = function() {
-      if (Audio) Audio.startMusic();
+      var raw = State._getRawState();
+      if (Audio && !raw.settings.isMuted && !raw.settings.isMusicMuted && raw.settings.musicVolume > 0) {
+        Audio.startMusic();
+      }
       document.removeEventListener('click', startMusicOnce);
       document.removeEventListener('keydown', startMusicOnce);
     };
     document.addEventListener('click', startMusicOnce);
     document.addEventListener('keydown', startMusicOnce);
 
-    // Initial HUD & theme
+    // Initial HUD, audio & theme
+    applySavedAudioSettings();
     updateGlobalHUD();
     updateHubView();
+  }
+
+  function applySavedAudioSettings() {
+    if (!State) return;
+    var raw = State._getRawState();
+    var s = raw.settings || {};
+    if (Audio) {
+      Audio.setMuted(Boolean(s.isMuted));
+      var sv = Number.isFinite(s.sfxVolume) ? s.sfxVolume : 0.8;
+      var mv = Number.isFinite(s.musicVolume) ? s.musicVolume : 0.6;
+      Audio.setSoundVolume(s.isSfxMuted ? 0 : sv);
+      Audio.setMusicVolume(s.isMusicMuted ? 0 : mv);
+    }
+    syncAudioControlsUI();
+  }
+
+  function syncAudioControlsUI() {
+    if (!State) return;
+    var raw = State._getRawState();
+    var s = raw.settings || {};
+    var isMuted = Boolean(s.isMuted);
+    var isMusicOn = !isMuted && !s.isMusicMuted && ((Number.isFinite(s.musicVolume) ? s.musicVolume : 0.6) > 0);
+    var isSfxOn = !isMuted && !s.isSfxMuted && ((Number.isFinite(s.sfxVolume) ? s.sfxVolume : 0.8) > 0);
+    var allOff = isMuted || (!isMusicOn && !isSfxOn);
+
+    var soundBtns = [
+      document.getElementById('hero-btn-sound'),
+      document.getElementById('hub-btn-sound'),
+      document.getElementById('catalog-btn-sound')
+    ];
+    soundBtns.forEach(function(btn) {
+      if (btn) {
+        btn.innerHTML = '<span class="icon-slot">' + (allOff ? '🔇' : '🔊') + '</span>';
+        btn.title = allOff ? 'Включить звук' : 'Выключить звук';
+        btn.setAttribute('aria-pressed', String(allOff));
+      }
+    });
+
+    var settingMuteBtn = document.getElementById('setting-btn-mute');
+    if (settingMuteBtn) {
+      settingMuteBtn.textContent = isMuted ? '🔇 Звук выключен (Включить)' : '🔊 Выключить звук';
+      settingMuteBtn.classList.toggle('btn-danger', isMuted);
+      settingMuteBtn.setAttribute('aria-pressed', String(isMuted));
+    }
+
+    var pauseToggleMusic = document.getElementById('pause-toggle-music');
+    if (pauseToggleMusic) {
+      pauseToggleMusic.textContent = isMusicOn ? '🔊 Вкл' : '🔇 Выкл';
+      pauseToggleMusic.classList.toggle('btn-primary', isMusicOn);
+      pauseToggleMusic.classList.toggle('btn-danger', !isMusicOn);
+      pauseToggleMusic.setAttribute('aria-pressed', String(isMusicOn));
+    }
+
+    var pauseToggleSfx = document.getElementById('pause-toggle-sfx');
+    if (pauseToggleSfx) {
+      pauseToggleSfx.textContent = isSfxOn ? '🔊 Вкл' : '🔇 Выкл';
+      pauseToggleSfx.classList.toggle('btn-primary', isSfxOn);
+      pauseToggleSfx.classList.toggle('btn-danger', !isSfxOn);
+      pauseToggleSfx.setAttribute('aria-pressed', String(isSfxOn));
+    }
   }
 
   function toggleMute() {
     var raw = State._getRawState();
     var newMuted = !raw.settings.isMuted;
     State.updateSettings({ isMuted: newMuted });
-    if (Audio) Audio.setMuted(newMuted);
-
-    var soundBtns = [document.getElementById('hero-btn-sound'), document.getElementById('hub-btn-sound')];
-    soundBtns.forEach(function(btn) {
-      if (btn) btn.innerHTML = '<span class="icon-slot">' + (newMuted ? '🔇' : '🔊') + '</span>';
-    });
+    if (Audio) {
+      Audio.setMuted(newMuted);
+      if (!newMuted) {
+        if (!raw.settings.isMusicMuted && raw.settings.musicVolume > 0 && !Audio.isMusicPlaying()) {
+          Audio.startMusic();
+        }
+        if (!raw.settings.isSfxMuted && raw.settings.sfxVolume > 0) {
+          Audio.playSFX('click');
+        }
+      }
+    }
+    syncAudioControlsUI();
   }
 
   function setupDebugPanel() {

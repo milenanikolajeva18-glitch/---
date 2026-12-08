@@ -790,7 +790,8 @@
       '<path d="M74 80 C72 76 70 74 68 76" stroke="#16A34A" stroke-width="2" fill="none" />' +
       // Fire sparks
       '<polygon points="86,72 88,76 92,76 89,79 90,83 86,81 82,83 83,79 80,76 84,76" fill="#F59E0B" />' +
-      '<text x="80" y="128" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#FEF08A" text-anchor="middle">ОСТРЫЙ</text>' +
+      '<text x="80" y="126" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.5" fill="#FEF08A" text-anchor="middle">СЛАДКИЙ ЧИЛИ</text>' +
+      '<text x="80" y="135" font-family="Consolas, monospace" font-weight="bold" font-size="5.5" fill="#FFF" text-anchor="middle">ОСТРЫЙ СОУС</text>' +
     '</g>';
 
   // L4.4: Teriyaki Bottle
@@ -1483,6 +1484,803 @@ PRODUCTS['lemon_sauce'] =
       '<text x="80" y="132" font-family="Consolas, monospace" font-size="6" fill="#FEF3C7" text-anchor="middle">С СЫРОМ</text>' +
     '</g>';
 
+  // --- PRO EDITION NEW PRODUCT ILLUSTRATIONS ---
+
+  // L1.1 & L14.5: Cola Glass with Ice & Straw
+  PRODUCTS['soda_glass'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="34" ry="7" fill="#000" opacity="0.3" />' +
+      '<path d="M98 16 L88 46 L82 126" stroke="#EF4444" stroke-width="4.5" stroke-linecap="round" fill="none" />' +
+      '<path d="M98 16 L88 46" stroke="#FFF" stroke-width="4.5" stroke-dasharray="4,4" stroke-linecap="round" fill="none" />' +
+      '<polygon points="50,38 110,38 98,142 62,142" fill="#E0F2FE" opacity="0.25" stroke="#94A3B8" stroke-width="2" />' +
+      '<polygon points="53,54 107,54 97,138 63,138" fill="#3B0A0A" />' +
+      '<polygon points="56,56 72,56 68,136 63,136" fill="#7F1D1D" opacity="0.55" />' +
+      '<rect x="60" y="58" width="16" height="14" rx="3" fill="#E0F2FE" opacity="0.85" transform="rotate(-12 68 65)" />' +
+      '<rect x="82" y="60" width="15" height="14" rx="3" fill="#BAE6FD" opacity="0.85" transform="rotate(14 89 67)" />' +
+      '<rect x="70" y="72" width="14" height="12" rx="3" fill="#E0F2FE" opacity="0.7" transform="rotate(6 77 78)" />' +
+      '<ellipse cx="80" cy="54" rx="27" ry="5" fill="#FDE68A" opacity="0.7" />' +
+      '<circle cx="64" cy="100" r="1.5" fill="#FDE68A" opacity="0.8" />' +
+      '<circle cx="90" cy="112" r="2" fill="#FDE68A" opacity="0.8" />' +
+      '<circle cx="74" cy="124" r="1.5" fill="#FDE68A" opacity="0.7" />' +
+      '<rect x="58" y="90" width="44" height="24" rx="4" fill="#DC2626" stroke="#FEF08A" stroke-width="1" />' +
+      '<text x="80" y="102" font-family="Segoe UI, sans-serif" font-weight="900" font-size="10" fill="#FFF" text-anchor="middle">COLA</text>' +
+      '<text x="80" y="111" font-family="Consolas, monospace" font-weight="bold" font-size="5.8" fill="#FEF08A" text-anchor="middle">СТАКАН 0.5 Л</text>' +
+    '</g>';
+
+  // L5.3: Green Olives without Pit
+  PRODUCTS['green_olives'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="38" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="48" y="44" width="64" height="98" rx="8" fill="#65A30D" stroke="#A3E635" stroke-width="2" />' +
+      '<ellipse cx="80" cy="44" rx="32" ry="8" fill="#CBD5E1" stroke="#94A3B8" stroke-width="1.5" />' +
+      '<rect x="48" y="66" width="64" height="58" fill="#ECFCCB" />' +
+      '<ellipse cx="69" cy="92" rx="10" ry="8" fill="#84CC16" stroke="#3F6212" stroke-width="1.5" />' +
+      '<circle cx="69" cy="92" r="2.8" fill="#DC2626" />' +
+      '<ellipse cx="91" cy="96" rx="10" ry="8" fill="#84CC16" stroke="#3F6212" stroke-width="1.5" />' +
+      '<circle cx="91" cy="96" r="2.8" fill="#DC2626" />' +
+      '<path d="M62 78 Q80 82 98 76" stroke="#3F6212" stroke-width="2" fill="none" />' +
+      '<text x="80" y="113" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#365314" text-anchor="middle">ОЛИВКИ</text>' +
+      '<text x="80" y="121" font-family="Consolas, monospace" font-weight="bold" font-size="5.5" fill="#4D7C0F" text-anchor="middle">БЕЗ КОСТОЧКИ</text>' +
+    '</g>';
+
+  // L7.1: Country Potato Wedges
+  PRODUCTS['country_potatoes'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="42" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="42" y="46" width="76" height="96" rx="6" fill="#0369A1" stroke="#38BDF8" stroke-width="2" />' +
+      '<text x="50" y="58" font-size="11" fill="#BAE6FD">❄</text>' +
+      '<text x="80" y="59" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#FFF" text-anchor="middle">КАРТОФЕЛЬ</text>' +
+      '<text x="80" y="68" font-family="Consolas, monospace" font-weight="bold" font-size="6" fill="#FDE047" text-anchor="middle">ПО-ДЕРЕВЕНСКИ</text>' +
+      '<path d="M52 108 Q64 76 74 82 Q70 108 58 116 Z" fill="#FBBF24" stroke="#92400E" stroke-width="2.5" />' +
+      '<path d="M72 114 Q82 78 94 84 Q88 112 78 120 Z" fill="#F59E0B" stroke="#78350F" stroke-width="2.5" />' +
+      '<path d="M88 110 Q100 84 108 92 Q102 114 94 118 Z" fill="#FCD34D" stroke="#92400E" stroke-width="2.5" />' +
+      '<circle cx="64" cy="96" r="1.5" fill="#15803D" />' +
+      '<circle cx="84" cy="98" r="1.5" fill="#15803D" />' +
+      '<circle cx="98" cy="104" r="1.5" fill="#15803D" />' +
+      '<rect x="46" y="124" width="68" height="12" rx="2" fill="#78350F" />' +
+      '<text x="80" y="133" font-family="Consolas, monospace" font-size="6" fill="#FEF3C7" text-anchor="middle">ДОЛЬКАМИ</text>' +
+    '</g>';
+
+  // L7.4: Potato Dumplings
+  PRODUCTS['potato_dumplings'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="42" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="44" y="46" width="72" height="96" rx="8" fill="#1D4ED8" stroke="#93C5FD" stroke-width="2" />' +
+      '<text x="51" y="59" font-size="11" fill="#BAE6FD">❄</text>' +
+      '<text x="80" y="62" font-family="Segoe UI, sans-serif" font-weight="900" font-size="8" fill="#FFF" text-anchor="middle">ВАРЕНИКИ</text>' +
+      '<path d="M54 96 C54 82 78 82 78 96 Z" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5" />' +
+      '<path d="M78 102 C78 88 104 88 104 102 Z" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5" />' +
+      '<ellipse cx="90" cy="82" rx="10" ry="7" fill="#D97706" stroke="#92400E" stroke-width="1.2" />' +
+      '<circle cx="87" cy="80" r="1" fill="#78350F" />' +
+      '<circle cx="93" cy="83" r="1" fill="#78350F" />' +
+      '<rect x="48" y="118" width="64" height="16" rx="3" fill="#B45309" />' +
+      '<text x="80" y="129" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="6.5" fill="#FEF08A" text-anchor="middle">С КАРТОФЕЛЕМ</text>' +
+    '</g>';
+
+  // L7.6: Frozen Berry Dessert
+  PRODUCTS['frozen_berry_dessert'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="36" ry="7" fill="#000" opacity="0.3" />' +
+      '<polygon points="48,74 112,74 100,140 60,140" fill="#FCE7F3" stroke="#EC4899" stroke-width="2" />' +
+      '<circle cx="68" cy="68" r="16" fill="#DB2777" />' +
+      '<circle cx="92" cy="68" r="16" fill="#9333EA" />' +
+      '<circle cx="80" cy="56" r="17" fill="#F43F5E" />' +
+      '<circle cx="80" cy="40" r="5" fill="#1E1B4B" />' +
+      '<path d="M84 40 Q94 34 92 44 Z" fill="#22C55E" />' +
+      '<text x="52" y="54" font-size="11" fill="#BAE6FD">❄</text>' +
+      '<rect x="52" y="96" width="56" height="26" rx="3" fill="#831843" />' +
+      '<text x="80" y="108" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7" fill="#FFF" text-anchor="middle">ЯГОДНЫЙ</text>' +
+      '<text x="80" y="118" font-family="Consolas, monospace" font-weight="bold" font-size="6.5" fill="#FDE047" text-anchor="middle">ДЕСЕРТ</text>' +
+    '</g>';
+
+  // L8.2: Fitness Granola Pouch
+  PRODUCTS['fitness_granola'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="40" ry="7" fill="#000" opacity="0.3" />' +
+      '<path d="M46 42 L114 42 L118 136 C118 142 112 144 106 144 L54 144 C48 144 42 142 42 136 Z" fill="#065F46" stroke="#34D399" stroke-width="2" />' +
+      '<rect x="46" y="34" width="68" height="10" rx="2" fill="#047857" />' +
+      '<rect x="50" y="54" width="60" height="24" rx="3" fill="#ECFDF5" />' +
+      '<text x="80" y="65" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#065F46" text-anchor="middle">ФИТНЕС</text>' +
+      '<text x="80" y="74" font-family="Segoe UI, sans-serif" font-weight="900" font-size="8" fill="#047857" text-anchor="middle">ГРАНОЛА</text>' +
+      '<circle cx="80" cy="108" r="22" fill="#FEF3C7" stroke="#D97706" stroke-width="2" />' +
+      '<circle cx="72" cy="104" r="5" fill="#B45309" />' +
+      '<circle cx="86" cy="102" r="6" fill="#D97706" />' +
+      '<circle cx="78" cy="115" r="5.5" fill="#92400E" />' +
+      '<circle cx="90" cy="114" r="4" fill="#DC2626" />' +
+      '<circle cx="69" cy="114" r="4" fill="#F59E0B" />' +
+    '</g>';
+
+  // L8.3: Isotonic Sport Drink 0.5L
+  PRODUCTS['isotonic_drink'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="32" ry="6" fill="#000" opacity="0.3" />' +
+      '<rect x="74" y="16" width="12" height="10" rx="2" fill="#38BDF8" />' +
+      '<rect x="68" y="26" width="24" height="10" rx="2" fill="#0F172A" />' +
+      '<path d="M68 36 L92 36 L100 54 C102 64 96 72 96 82 C96 92 102 100 102 114 L100 138 C100 144 94 146 80 146 C66 146 60 144 60 138 L58 114 C58 100 64 92 64 82 C64 72 58 64 60 54 Z" fill="#0EA5E9" stroke="#7DD3FC" stroke-width="2" />' +
+      '<rect x="58" y="76" width="44" height="38" rx="3" fill="#0F172A" />' +
+      '<polygon points="82,80 75,92 80,92 77,102 86,89 81,89" fill="#FDE047" />' +
+      '<text x="80" y="110" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.5" fill="#38BDF8" text-anchor="middle">ISOTONIC 0.5Л</text>' +
+    '</g>';
+
+  // L8.4: Detox Green Smoothie
+  PRODUCTS['green_smoothie'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="34" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="70" y="24" width="20" height="10" rx="2" fill="#15803D" />' +
+      '<rect x="54" y="34" width="52" height="108" rx="14" fill="#22C55E" stroke="#86EFAC" stroke-width="2" />' +
+      '<path d="M80 60 C92 60 96 74 80 86 C64 74 68 60 80 60 Z" fill="#14532D" />' +
+      '<line x1="80" y1="64" x2="80" y2="88" stroke="#86EFAC" stroke-width="1.5" />' +
+      '<rect x="56" y="92" width="48" height="32" rx="3" fill="#ECFDF5" />' +
+      '<text x="80" y="105" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#15803D" text-anchor="middle">ДЕТОКС</text>' +
+      '<text x="80" y="116" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="6" fill="#166534" text-anchor="middle">ЗЕЛЕНЫЙ СМУЗИ</text>' +
+    '</g>';
+
+  // L8.6: Fitness Peanut Butter Jar
+  PRODUCTS['peanut_butter'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="38" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="52" y="48" width="56" height="92" rx="10" fill="#B45309" stroke="#FDE68A" stroke-width="2" />' +
+      '<rect x="54" y="34" width="52" height="16" rx="4" fill="#78350F" />' +
+      '<rect x="52" y="72" width="56" height="46" fill="#FEF3C7" />' +
+      '<ellipse cx="74" cy="88" rx="7" ry="5" fill="#D97706" stroke="#78350F" stroke-width="1" />' +
+      '<ellipse cx="85" cy="88" rx="7" ry="5" fill="#D97706" stroke="#78350F" stroke-width="1" />' +
+      '<text x="80" y="104" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.8" fill="#78350F" text-anchor="middle">АРАХИСОВАЯ</text>' +
+      '<text x="80" y="113" font-family="Consolas, monospace" font-weight="bold" font-size="6" fill="#92400E" text-anchor="middle">ПАСТА ФИТНЕС</text>' +
+    '</g>';
+
+  // L9.1: Glazed Curd Bar
+  PRODUCTS['glazed_curd_bar'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="44" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="28" y="64" width="70" height="52" rx="6" fill="#0284C7" stroke="#38BDF8" stroke-width="2" />' +
+      '<text x="62" y="86" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#FFF" text-anchor="middle">СЫРОК</text>' +
+      '<text x="62" y="98" font-family="Consolas, monospace" font-size="5.5" fill="#FDE047" text-anchor="middle">ГЛАЗИРОВАННЫЙ</text>' +
+      '<rect x="90" y="68" width="42" height="44" rx="6" fill="#451A03" stroke="#78350F" stroke-width="2" />' +
+      '<rect x="112" y="74" width="16" height="32" rx="3" fill="#FFFBEB" />' +
+    '</g>';
+
+  // L9.2: Sponge Bear Cake
+  PRODUCTS['sponge_bear_cake'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="40" ry="7" fill="#000" opacity="0.3" />' +
+      '<circle cx="58" cy="48" r="10" fill="#D97706" stroke="#92400E" stroke-width="1.5" />' +
+      '<circle cx="102" cy="48" r="10" fill="#D97706" stroke="#92400E" stroke-width="1.5" />' +
+      '<circle cx="80" cy="60" r="22" fill="#F59E0B" stroke="#92400E" stroke-width="1.5" />' +
+      '<rect x="54" y="76" width="52" height="46" rx="14" fill="#F59E0B" stroke="#92400E" stroke-width="1.5" />' +
+      '<circle cx="72" cy="56" r="2.5" fill="#451A03" />' +
+      '<circle cx="88" cy="56" r="2.5" fill="#451A03" />' +
+      '<ellipse cx="80" cy="64" rx="6" ry="4" fill="#FEF3C7" />' +
+      '<circle cx="80" cy="63" r="2" fill="#451A03" />' +
+      '<ellipse cx="80" cy="98" rx="14" ry="12" fill="#451A03" />' +
+      '<rect x="38" y="122" width="84" height="18" rx="4" fill="#1E293B" stroke="#F59E0B" stroke-width="1" />' +
+      '<text x="80" y="134" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.8" fill="#FDE047" text-anchor="middle">БИСКВИТ С НАЧИНКОЙ</text>' +
+    '</g>';
+
+  // L9.3: Instant Cocoa
+  PRODUCTS['instant_cocoa'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="40" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="46" y="46" width="68" height="94" rx="8" fill="#FACC15" stroke="#CA8A04" stroke-width="2" />' +
+      '<rect x="50" y="34" width="60" height="14" rx="4" fill="#78350F" />' +
+      '<rect x="48" y="64" width="64" height="58" rx="4" fill="#451A03" />' +
+      '<rect x="68" y="72" width="22" height="18" rx="3" fill="#FFF" />' +
+      '<path d="M90 76 C96 76 96 86 90 86" stroke="#FFF" stroke-width="2.5" fill="none" />' +
+      '<rect x="70" y="74" width="18" height="6" fill="#78350F" />' +
+      '<text x="80" y="104" font-family="Segoe UI, sans-serif" font-weight="900" font-size="8.5" fill="#FDE047" text-anchor="middle">КАКАО</text>' +
+      '<text x="80" y="115" font-family="Consolas, monospace" font-weight="bold" font-size="5.8" fill="#FFF" text-anchor="middle">РАСТВОРИМОЕ</text>' +
+    '</g>';
+
+  // L9.4: Milk Slice
+  PRODUCTS['milk_slice'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="44" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="34" y="48" width="92" height="22" rx="4" fill="#451A03" stroke="#290E02" stroke-width="1.5" />' +
+      '<rect x="36" y="68" width="88" height="26" rx="2" fill="#FFFBEB" stroke="#E2E8F0" stroke-width="1" />' +
+      '<rect x="34" y="92" width="92" height="22" rx="4" fill="#451A03" stroke="#290E02" stroke-width="1.5" />' +
+      '<rect x="40" y="120" width="80" height="18" rx="4" fill="#0284C7" />' +
+      '<text x="80" y="132" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7" fill="#FFF" text-anchor="middle">МОЛОЧНЫЙ ЛОМТИК</text>' +
+    '</g>';
+
+  // L9.5: Small 0.2L Kids Apple Juice Box
+  PRODUCTS['kids_apple_juice_small'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="28" ry="6" fill="#000" opacity="0.3" />' +
+      '<path d="M98 46 L108 32 L116 34" stroke="#FACC15" stroke-width="3" stroke-linecap="round" fill="none" />' +
+      '<rect x="54" y="62" width="52" height="80" rx="5" fill="#16A34A" stroke="#86EFAC" stroke-width="2" />' +
+      '<circle cx="80" cy="96" r="14" fill="#84CC16" stroke="#ECFCCB" stroke-width="1.5" />' +
+      '<path d="M80 82 Q84 74 88 78" stroke="#365314" stroke-width="2" fill="none" />' +
+      '<text x="80" y="75" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.5" fill="#FFF" text-anchor="middle">ДЕТСКИЙ СОК</text>' +
+      '<rect x="58" y="120" width="44" height="15" rx="3" fill="#14532D" />' +
+      '<text x="80" y="130" font-family="Consolas, monospace" font-weight="bold" font-size="6.5" fill="#FDE047" text-anchor="middle">0.2 Л • ЯБЛОКО</text>' +
+    '</g>';
+
+  // L9.6: Sweet Corn Sticks
+  PRODUCTS['corn_sticks'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="42" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="44" y="40" width="72" height="102" rx="8" fill="#EF4444" stroke="#FCA5A5" stroke-width="2" />' +
+      '<rect x="48" y="48" width="64" height="24" rx="4" fill="#FEF08A" />' +
+      '<text x="80" y="59" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7" fill="#991B1B" text-anchor="middle">КУКУРУЗНЫЕ</text>' +
+      '<text x="80" y="68" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#B91C1C" text-anchor="middle">ПАЛОЧКИ</text>' +
+      '<rect x="56" y="84" width="32" height="11" rx="5.5" fill="#FACC15" stroke="#CA8A04" stroke-width="1.2" transform="rotate(-18 72 89)" />' +
+      '<rect x="70" y="96" width="34" height="11" rx="5.5" fill="#FDE047" stroke="#CA8A04" stroke-width="1.2" transform="rotate(15 87 101)" />' +
+      '<rect x="56" y="110" width="32" height="11" rx="5.5" fill="#FACC15" stroke="#CA8A04" stroke-width="1.2" transform="rotate(-8 72 115)" />' +
+      '<circle cx="68" cy="88" r="1.5" fill="#FFF" />' +
+      '<circle cx="88" cy="99" r="1.5" fill="#FFF" />' +
+      '<circle cx="74" cy="114" r="1.5" fill="#FFF" />' +
+      '<text x="80" y="135" font-family="Consolas, monospace" font-weight="bold" font-size="5.5" fill="#FEF08A" text-anchor="middle">СЛАДКИЕ В ПУДРЕ</text>' +
+    '</g>';
+
+  // L10.1: Sushi Rice Dressing
+  PRODUCTS['sushi_rice_dressing'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="32" ry="6" fill="#000" opacity="0.3" />' +
+      '<rect x="71" y="20" width="18" height="14" rx="2" fill="#E11D48" />' +
+      '<path d="M68 34 L92 34 L100 58 L100 138 C100 144 94 146 80 146 C66 146 60 144 60 138 L60 58 Z" fill="#FDE68A" stroke="#D97706" stroke-width="2" />' +
+      '<rect x="62" y="72" width="36" height="48" rx="3" fill="#FFFBEB" stroke="#E11D48" stroke-width="1.5" />' +
+      '<ellipse cx="80" cy="86" rx="10" ry="6" fill="#18181B" />' +
+      '<ellipse cx="80" cy="85" rx="8" ry="4" fill="#FFF" />' +
+      '<circle cx="80" cy="85" r="2.5" fill="#EF4444" />' +
+      '<text x="80" y="103" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.5" fill="#9F1239" text-anchor="middle">ЗАПРАВКА</text>' +
+      '<text x="80" y="113" font-family="Consolas, monospace" font-weight="bold" font-size="6" fill="#78350F" text-anchor="middle">ДЛЯ СУШИ</text>' +
+    '</g>';
+
+  // L10.2: Bubble Tea with Tapioca Pearls
+  PRODUCTS['bubble_tea'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="34" ry="7" fill="#000" opacity="0.3" />' +
+      '<line x1="88" y1="12" x2="78" y2="128" stroke="#E11D48" stroke-width="7" stroke-linecap="round" />' +
+      '<polygon points="50,42 110,42 98,142 62,142" fill="#F5D0A9" stroke="#D97706" stroke-width="2" />' +
+      '<ellipse cx="80" cy="42" rx="30" ry="6" fill="#FFF" stroke="#CBD5E1" stroke-width="1.5" />' +
+      '<circle cx="68" cy="130" r="5" fill="#1C1917" />' +
+      '<circle cx="80" cy="132" r="5" fill="#1C1917" />' +
+      '<circle cx="91" cy="129" r="5" fill="#1C1917" />' +
+      '<circle cx="74" cy="121" r="4.5" fill="#292524" />' +
+      '<circle cx="86" cy="122" r="4.5" fill="#292524" />' +
+      '<rect x="54" y="72" width="52" height="28" rx="4" fill="#881337" />' +
+      '<text x="80" y="84" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#FFF" text-anchor="middle">BUBBLE TEA</text>' +
+      '<text x="80" y="94" font-family="Consolas, monospace" font-size="5.8" fill="#FDE047" text-anchor="middle">С ТАПИОКОЙ</text>' +
+    '</g>';
+
+  // L10.3: Hoisin Sauce
+  PRODUCTS['hoisin_sauce'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="36" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="52" y="48" width="56" height="92" rx="8" fill="#4C0519" stroke="#881337" stroke-width="2" />' +
+      '<rect x="56" y="34" width="48" height="14" rx="4" fill="#DC2626" />' +
+      '<rect x="54" y="68" width="52" height="54" rx="3" fill="#FEF3C7" />' +
+      '<rect x="70" y="72" width="20" height="18" rx="2" fill="#9F1239" />' +
+      '<text x="80" y="85" font-family="sans-serif" font-size="11" fill="#FFF" text-anchor="middle">鮮</text>' +
+      '<text x="80" y="103" font-family="Segoe UI, sans-serif" font-weight="900" font-size="8.5" fill="#4C0519" text-anchor="middle">HOISIN</text>' +
+      '<text x="80" y="114" font-family="Consolas, monospace" font-weight="bold" font-size="5.8" fill="#9F1239" text-anchor="middle">СОУС ХОЙСИН</text>' +
+    '</g>';
+
+  // L10.4: Wok Noodles
+  PRODUCTS['wok_noodles'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="42" ry="7" fill="#000" opacity="0.3" />' +
+      '<line x1="92" y1="22" x2="72" y2="74" stroke="#78350F" stroke-width="3.5" stroke-linecap="round" />' +
+      '<line x1="106" y1="24" x2="84" y2="74" stroke="#92400E" stroke-width="3.5" stroke-linecap="round" />' +
+      '<path d="M54 66 Q66 50 80 60 Q94 50 106 66 Z" fill="#FDE047" stroke="#CA8A04" stroke-width="1.5" />' +
+      '<circle cx="72" cy="58" r="5" fill="#EA580C" />' +
+      '<circle cx="88" cy="60" r="5" fill="#DC2626" />' +
+      '<polygon points="46,66 114,66 102,140 58,140" fill="#DC2626" stroke="#FEF08A" stroke-width="2" />' +
+      '<rect x="56" y="84" width="48" height="34" rx="3" fill="#FFFBEB" />' +
+      '<text x="80" y="98" font-family="Segoe UI, sans-serif" font-weight="900" font-size="8" fill="#991B1B" text-anchor="middle">ВОК ЛАПША</text>' +
+      '<text x="80" y="109" font-family="Consolas, monospace" font-weight="bold" font-size="5.5" fill="#B45309" text-anchor="middle">КИСЛО-СЛАДКАЯ</text>' +
+    '</g>';
+
+  // L10.5: Sweet Chili Bottle
+  PRODUCTS['sweet_chili_sauce'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="32" ry="6" fill="#000" opacity="0.3" />' +
+      '<rect x="72" y="18" width="16" height="14" rx="2" fill="#16A34A" />' +
+      '<path d="M68 32 L92 32 L98 56 L98 138 C98 144 92 146 80 146 C68 146 62 144 62 138 L62 56 Z" fill="#EA580C" stroke="#FDBA74" stroke-width="1.5" />' +
+      '<circle cx="70" cy="64" r="1.5" fill="#FEF08A" />' +
+      '<circle cx="88" cy="70" r="1.5" fill="#FEF08A" />' +
+      '<circle cx="76" cy="128" r="1.5" fill="#FEF08A" />' +
+      '<rect x="62" y="78" width="36" height="40" rx="2" fill="#FFF" />' +
+      '<text x="80" y="94" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7" fill="#DC2626" text-anchor="middle">СЛАДКИЙ</text>' +
+      '<text x="80" y="106" font-family="Segoe UI, sans-serif" font-weight="900" font-size="8.5" fill="#991B1B" text-anchor="middle">ЧИЛИ</text>' +
+    '</g>';
+
+  // L10.5: Plum Sauce Bottle
+  PRODUCTS['plum_sauce'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="32" ry="6" fill="#000" opacity="0.3" />' +
+      '<rect x="70" y="20" width="20" height="14" rx="2" fill="#7E22CE" />' +
+      '<path d="M66 34 L94 34 L100 58 L100 138 C100 144 94 146 80 146 C66 146 60 144 60 138 L60 58 Z" fill="#581C87" stroke="#C084FC" stroke-width="1.5" />' +
+      '<rect x="62" y="72" width="36" height="48" rx="3" fill="#FAF5FF" />' +
+      '<circle cx="80" cy="88" r="9" fill="#9333EA" />' +
+      '<path d="M80 79 Q86 74 88 78" stroke="#16A34A" stroke-width="2" fill="none" />' +
+      '<text x="80" y="107" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.8" fill="#581C87" text-anchor="middle">СЛИВОВЫЙ</text>' +
+      '<text x="80" y="116" font-family="Consolas, monospace" font-weight="bold" font-size="6" fill="#7E22CE" text-anchor="middle">СОУС</text>' +
+    '</g>';
+
+  // L10.6: Sweet Chili Dip Portion 50g
+  PRODUCTS['sweet_chili_dip'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="140" rx="46" ry="8" fill="#000" opacity="0.3" />' +
+      '<polygon points="34,66 126,66 112,130 48,130" fill="#FFF" stroke="#CBD5E1" stroke-width="2" />' +
+      '<ellipse cx="80" cy="66" rx="46" ry="12" fill="#DC2626" stroke="#F87171" stroke-width="2" />' +
+      '<circle cx="64" cy="65" r="2" fill="#FEF08A" />' +
+      '<circle cx="84" cy="62" r="2" fill="#FEF08A" />' +
+      '<circle cx="96" cy="68" r="2" fill="#FEF08A" />' +
+      '<rect x="48" y="88" width="64" height="30" rx="4" fill="#991B1B" />' +
+      '<text x="80" y="101" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7" fill="#FFF" text-anchor="middle">СЛАДКИЙ ЧИЛИ</text>' +
+      '<text x="80" y="112" font-family="Consolas, monospace" font-weight="bold" font-size="6.5" fill="#FDE047" text-anchor="middle">ДИП-СОУС • 50 Г</text>' +
+    '</g>';
+
+  // L11.1 & L11.4: Borodinsky Dark Rye Bread
+  PRODUCTS['borodinsky_bread'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="46" ry="8" fill="#000" opacity="0.3" />' +
+      '<path d="M36 74 C36 52 124 52 124 74 L124 128 C124 134 118 138 110 138 L50 138 C42 138 36 134 36 128 Z" fill="#451A03" stroke="#290E02" stroke-width="2" />' +
+      '<path d="M38 72 C38 54 122 54 122 72 Z" fill="#290E02" />' +
+      '<circle cx="60" cy="62" r="2" fill="#D97706" />' +
+      '<circle cx="76" cy="59" r="2" fill="#F59E0B" />' +
+      '<circle cx="94" cy="62" r="2" fill="#D97706" />' +
+      '<circle cx="84" cy="65" r="2" fill="#F59E0B" />' +
+      '<rect x="44" y="88" width="72" height="32" rx="4" fill="#78350F" stroke="#F59E0B" stroke-width="1" />' +
+      '<text x="80" y="102" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#FEF08A" text-anchor="middle">БОРОДИНСКИЙ</text>' +
+      '<text x="80" y="113" font-family="Consolas, monospace" font-size="6" fill="#FDE68A" text-anchor="middle">РЖАНОЙ С ПАТОКОЙ</text>' +
+    '</g>';
+
+  // L11.2: Burger Bun with Sesame Seeds
+  PRODUCTS['burger_bun'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="142" rx="46" ry="8" fill="#000" opacity="0.3" />' +
+      '<rect x="34" y="102" width="92" height="24" rx="8" fill="#D97706" stroke="#92400E" stroke-width="1.5" />' +
+      '<rect x="36" y="96" width="88" height="8" rx="3" fill="#FEF3C7" />' +
+      '<path d="M32 96 C32 48 128 48 128 96 Z" fill="#F59E0B" stroke="#B45309" stroke-width="2" />' +
+      '<ellipse cx="56" cy="72" rx="3" ry="1.6" fill="#FFFBEB" transform="rotate(-20 56 72)" />' +
+      '<ellipse cx="76" cy="64" rx="3" ry="1.6" fill="#FFFBEB" transform="rotate(15 76 64)" />' +
+      '<ellipse cx="98" cy="70" rx="3" ry="1.6" fill="#FFFBEB" transform="rotate(-10 98 70)" />' +
+      '<ellipse cx="68" cy="80" rx="3" ry="1.6" fill="#FFFBEB" transform="rotate(25 68 80)" />' +
+      '<ellipse cx="88" cy="78" rx="3" ry="1.6" fill="#FFFBEB" transform="rotate(-15 88 78)" />' +
+      '<text x="80" y="118" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7" fill="#FFF" text-anchor="middle">БУЛОЧКА С КУНЖУТОМ</text>' +
+    '</g>';
+
+  // L11.3: Salted Crackers
+  PRODUCTS['salted_crackers'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="44" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="52" y="42" width="64" height="64" rx="8" fill="#D97706" stroke="#92400E" stroke-width="1.5" transform="rotate(10 84 74)" />' +
+      '<rect x="38" y="54" width="68" height="68" rx="8" fill="#FBBF24" stroke="#B45309" stroke-width="2" />' +
+      '<circle cx="56" cy="72" r="2.5" fill="#92400E" />' +
+      '<circle cx="72" cy="72" r="2.5" fill="#92400E" />' +
+      '<circle cx="88" cy="72" r="2.5" fill="#92400E" />' +
+      '<circle cx="56" cy="88" r="2.5" fill="#92400E" />' +
+      '<circle cx="72" cy="88" r="2.5" fill="#92400E" />' +
+      '<circle cx="88" cy="88" r="2.5" fill="#92400E" />' +
+      '<circle cx="56" cy="104" r="2.5" fill="#92400E" />' +
+      '<circle cx="72" cy="104" r="2.5" fill="#92400E" />' +
+      '<circle cx="88" cy="104" r="2.5" fill="#92400E" />' +
+      '<rect x="62" y="62" width="3" height="3" fill="#FFF" />' +
+      '<rect x="78" y="78" width="3" height="3" fill="#FFF" />' +
+      '<rect x="42" y="124" width="76" height="16" rx="3" fill="#78350F" />' +
+      '<text x="80" y="135" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7" fill="#FEF08A" text-anchor="middle">СОЛЕНЫЕ КРЕКЕРЫ</text>' +
+    '</g>';
+
+  // L11.4: French Brioche Bun
+  PRODUCTS['brioche_bun'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="144" rx="42" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="40" y="84" width="80" height="34" rx="10" fill="#F59E0B" stroke="#B45309" stroke-width="2" />' +
+      '<ellipse cx="80" cy="74" rx="34" ry="20" fill="#FBBF24" stroke="#B45309" stroke-width="2" />' +
+      '<circle cx="80" cy="54" r="14" fill="#FCD34D" stroke="#D97706" stroke-width="1.5" />' +
+      '<ellipse cx="74" cy="50" rx="5" ry="2.5" fill="#FFFBEB" opacity="0.7" />' +
+      '<rect x="40" y="120" width="80" height="16" rx="3" fill="#78350F" />' +
+      '<text x="80" y="131" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.8" fill="#FDE047" text-anchor="middle">БРИОШЬ ФРАНЦУЗСКАЯ</text>' +
+    '</g>';
+
+  // L11.4: Sourdough Bread
+  PRODUCTS['sourdough_bread'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="144" rx="46" ry="8" fill="#000" opacity="0.3" />' +
+      '<path d="M32 108 C32 54 128 54 128 108 C128 122 116 126 80 126 C44 126 32 122 32 108 Z" fill="#B45309" stroke="#78350F" stroke-width="2" />' +
+      '<path d="M56 76 Q80 68 104 78" stroke="#FEF3C7" stroke-width="3" fill="none" stroke-linecap="round" />' +
+      '<path d="M62 88 Q80 82 98 90" stroke="#FEF3C7" stroke-width="2.5" fill="none" stroke-linecap="round" />' +
+      '<rect x="38" y="122" width="84" height="18" rx="4" fill="#14532D" />' +
+      '<text x="80" y="134" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.8" fill="#86EFAC" text-anchor="middle">ХЛЕБ НА ЗАКВАСКЕ</text>' +
+    '</g>';
+
+  // L11.5: Plain Classic Croissant
+  PRODUCTS['plain_croissant'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="140" rx="46" ry="8" fill="#000" opacity="0.3" />' +
+      '<path d="M30 106 C36 66 64 52 80 52 C96 52 124 66 130 106 C116 112 104 98 80 98 C56 98 44 112 30 106 Z" fill="#D97706" stroke="#92400E" stroke-width="2" />' +
+      '<path d="M56 58 Q58 84 54 102" stroke="#92400E" stroke-width="1.8" fill="none" />' +
+      '<path d="M80 52 Q80 80 80 98" stroke="#92400E" stroke-width="1.8" fill="none" />' +
+      '<path d="M104 58 Q102 84 106 102" stroke="#92400E" stroke-width="1.8" fill="none" />' +
+      '<rect x="38" y="116" width="84" height="18" rx="4" fill="#78350F" />' +
+      '<text x="80" y="128" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.5" fill="#FEF08A" text-anchor="middle">КРУАССАН БЕЗ НАЧИНКИ</text>' +
+    '</g>';
+
+  // L12.1: Caramel Macchiato 450 ml
+  PRODUCTS['caramel_macchiato'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="34" ry="7" fill="#000" opacity="0.3" />' +
+      '<polygon points="50,48 110,48 98,142 62,142" fill="#FEF3C7" stroke="#D97706" stroke-width="2" />' +
+      '<polygon points="56,96 104,96 100,122 60,122" fill="#78350F" />' +
+      '<polygon points="60,122 100,122 98,142 62,142" fill="#D97706" />' +
+      '<path d="M48 48 C48 30 64 24 80 24 C96 24 112 30 112 48 Z" fill="#FFF" stroke="#E2E8F0" stroke-width="1.5" />' +
+      '<path d="M60 38 Q70 30 80 38 Q90 30 100 38" stroke="#D97706" stroke-width="2.5" fill="none" />' +
+      '<rect x="54" y="72" width="52" height="22" rx="3" fill="#451A03" />' +
+      '<text x="80" y="82" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.5" fill="#FDE047" text-anchor="middle">МАКИАТО</text>' +
+      '<text x="80" y="91" font-family="Consolas, monospace" font-size="5.5" fill="#FFF" text-anchor="middle">КАРАМЕЛЬ 450МЛ</text>' +
+    '</g>';
+
+  // L12.2: Vanilla Raf Coffee
+  PRODUCTS['vanilla_raf'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="144" rx="36" ry="7" fill="#000" opacity="0.3" />' +
+      '<path d="M48 56 L112 56 L104 132 C104 138 96 142 80 142 C64 142 56 138 56 132 Z" fill="#FDE68A" stroke="#CA8A04" stroke-width="2" />' +
+      '<path d="M110 72 C124 72 124 102 108 102" stroke="#CA8A04" stroke-width="5" fill="none" />' +
+      '<ellipse cx="80" cy="56" rx="32" ry="8" fill="#FFFBEB" stroke="#FDE047" stroke-width="1.5" />' +
+      '<circle cx="80" cy="55" r="4" fill="#FEF08A" />' +
+      '<rect x="54" y="80" width="52" height="30" rx="4" fill="#78350F" />' +
+      '<text x="80" y="94" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#FEF08A" text-anchor="middle">ВАНИЛЬНЫЙ</text>' +
+      '<text x="80" y="105" font-family="Consolas, monospace" font-weight="bold" font-size="7" fill="#FFF" text-anchor="middle">РАФ-КОФЕ</text>' +
+    '</g>';
+
+  // L12.3: Green Matcha Latte
+  PRODUCTS['matcha_latte'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="34" ry="7" fill="#000" opacity="0.3" />' +
+      '<polygon points="52,48 108,48 98,142 62,142" fill="#22C55E" stroke="#15803D" stroke-width="2" />' +
+      '<ellipse cx="80" cy="48" rx="28" ry="6" fill="#FFF" stroke="#DCFCE7" stroke-width="2" />' +
+      '<path d="M50 40 L110 40 L108 48 L52 48 Z" fill="#FFF" stroke="#CBD5E1" stroke-width="1.5" />' +
+      '<rect x="56" y="76" width="48" height="32" rx="4" fill="#14532D" />' +
+      '<text x="80" y="90" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#86EFAC" text-anchor="middle">МАТЧА</text>' +
+      '<text x="80" y="101" font-family="Consolas, monospace" font-weight="bold" font-size="7" fill="#FFF" text-anchor="middle">ЛАТТЕ</text>' +
+    '</g>';
+
+  // L12.4: Bottled Iced Coffee (Glass Bottle 0.25L)
+  PRODUCTS['iced_coffee_bottle'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="30" ry="6" fill="#000" opacity="0.3" />' +
+      '<rect x="70" y="18" width="20" height="10" rx="2" fill="#94A3B8" stroke="#475569" stroke-width="1" />' +
+      '<path d="M71 28 L89 28 L93 52 C98 64 102 74 102 92 L102 136 C102 143 96 146 80 146 C64 146 58 143 58 136 L58 92 C58 74 62 64 67 52 Z" fill="#92400E" stroke="#CBD5E1" stroke-width="2" />' +
+      '<line x1="64" y1="68" x2="64" y2="132" stroke="#FFF" stroke-width="2.5" opacity="0.35" stroke-linecap="round" />' +
+      '<rect x="60" y="76" width="40" height="40" rx="3" fill="#FFFBEB" />' +
+      '<text x="80" y="92" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.8" fill="#451A03" text-anchor="middle">ICE COFFEE</text>' +
+      '<text x="80" y="103" font-family="Consolas, monospace" font-weight="bold" font-size="6.2" fill="#B45309" text-anchor="middle">БУТЫЛКА</text>' +
+      '<text x="80" y="112" font-family="Consolas, monospace" font-size="5.5" fill="#78350F" text-anchor="middle">0.25 Л</text>' +
+    '</g>';
+
+  // L12.5: 4 Distinct Coffee Options
+  PRODUCTS['caramel_frappe'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="34" ry="7" fill="#000" opacity="0.3" />' +
+      '<line x1="80" y1="12" x2="80" y2="48" stroke="#16A34A" stroke-width="4.5" stroke-linecap="round" />' +
+      '<path d="M52 50 C52 24 108 24 108 50 Z" fill="#FFF" stroke="#CBD5E1" stroke-width="2" />' +
+      '<path d="M62 42 Q80 32 98 42" stroke="#D97706" stroke-width="3" fill="none" />' +
+      '<polygon points="50,50 110,50 98,142 62,142" fill="#D97706" stroke="#FDE68A" stroke-width="2" />' +
+      '<rect x="55" y="80" width="50" height="28" rx="4" fill="#451A03" />' +
+      '<text x="80" y="93" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.5" fill="#FDE047" text-anchor="middle">ФРАППУЧИНО</text>' +
+      '<text x="80" y="103" font-family="Consolas, monospace" font-size="5.5" fill="#FFF" text-anchor="middle">СО СЛИВКАМИ</text>' +
+    '</g>';
+
+  PRODUCTS['black_americano'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="146" rx="36" ry="7" fill="#000" opacity="0.3" />' +
+      '<path d="M66 36 Q70 26 66 18" stroke="#CBD5E1" stroke-width="2" fill="none" stroke-linecap="round" />' +
+      '<path d="M80 34 Q84 24 80 16" stroke="#CBD5E1" stroke-width="2" fill="none" stroke-linecap="round" />' +
+      '<path d="M94 36 Q98 26 94 18" stroke="#CBD5E1" stroke-width="2" fill="none" stroke-linecap="round" />' +
+      '<path d="M48 54 L112 54 L104 134 C104 140 94 144 80 144 C66 144 56 140 56 134 Z" fill="#1E293B" stroke="#475569" stroke-width="2" />' +
+      '<path d="M110 70 C124 70 124 100 108 100" stroke="#475569" stroke-width="5" fill="none" />' +
+      '<ellipse cx="80" cy="54" rx="32" ry="7" fill="#1C1917" stroke="#78350F" stroke-width="1.5" />' +
+      '<text x="80" y="94" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#FFF" text-anchor="middle">АМЕРИКАНО</text>' +
+      '<text x="80" y="106" font-family="Consolas, monospace" font-size="6" fill="#86EFAC" text-anchor="middle">БЕЗ СИРОПА</text>' +
+    '</g>';
+
+  PRODUCTS['vanilla_latte'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="34" ry="7" fill="#000" opacity="0.3" />' +
+      '<polygon points="52,44 108,44 98,142 62,142" fill="#FEF3C7" stroke="#D97706" stroke-width="2" />' +
+      '<polygon points="58,96 102,96 100,118 60,118" fill="#92400E" />' +
+      '<ellipse cx="80" cy="44" rx="28" ry="6" fill="#FFF" stroke="#E2E8F0" stroke-width="1.5" />' +
+      '<rect x="56" y="64" width="48" height="26" rx="3" fill="#FFFBEB" stroke="#CA8A04" stroke-width="1" />' +
+      '<text x="80" y="76" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.8" fill="#78350F" text-anchor="middle">ВАНИЛЬНЫЙ</text>' +
+      '<text x="80" y="86" font-family="Consolas, monospace" font-weight="bold" font-size="6.5" fill="#B45309" text-anchor="middle">ЛАТТЕ</text>' +
+    '</g>';
+
+  PRODUCTS['mocha_chocolate'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="34" ry="7" fill="#000" opacity="0.3" />' +
+      '<polygon points="52,48 108,48 98,142 62,142" fill="#451A03" stroke="#92400E" stroke-width="2" />' +
+      '<path d="M50 48 C50 32 110 32 110 48 Z" fill="#FFF" />' +
+      '<circle cx="72" cy="40" r="2" fill="#451A03" />' +
+      '<circle cx="84" cy="37" r="2" fill="#451A03" />' +
+      '<circle cx="88" cy="43" r="2" fill="#451A03" />' +
+      '<rect x="54" y="76" width="52" height="30" rx="4" fill="#290E02" stroke="#D97706" stroke-width="1" />' +
+      '<text x="80" y="90" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7" fill="#FDE047" text-anchor="middle">МОККАЧИНО</text>' +
+      '<text x="80" y="101" font-family="Consolas, monospace" font-size="5.8" fill="#FFF" text-anchor="middle">С ШОКОЛАДОМ</text>' +
+    '</g>';
+
+  // L13.1: Kids Cough Syrup (10 ml)
+  PRODUCTS['cough_syrup'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="34" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="68" y="20" width="24" height="14" rx="2" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1" />' +
+      '<path d="M66 34 L94 34 L100 56 L100 138 C100 143 94 146 80 146 C66 146 60 143 60 138 L60 56 Z" fill="#78350F" stroke="#B45309" stroke-width="2" />' +
+      '<rect x="62" y="68" width="36" height="54" rx="3" fill="#FFF" />' +
+      '<rect x="77" y="73" width="6" height="14" fill="#EF4444" rx="1" />' +
+      '<rect x="73" y="77" width="14" height="6" fill="#EF4444" rx="1" />' +
+      '<text x="80" y="99" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.8" fill="#1E293B" text-anchor="middle">СИРОП</text>' +
+      '<text x="80" y="108" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="5.5" fill="#DC2626" text-anchor="middle">ОТ КАШЛЯ</text>' +
+      '<text x="80" y="117" font-family="Consolas, monospace" font-size="5.5" fill="#475569" text-anchor="middle">ДОЗА 10 МЛ</text>' +
+    '</g>';
+
+  // L13.2: Throat Lozenges
+  PRODUCTS['throat_lozenges'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="44" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="34" y="44" width="92" height="94" rx="8" fill="#0F766E" stroke="#5EEAD4" stroke-width="2" />' +
+      '<rect x="40" y="50" width="80" height="24" rx="4" fill="#FFF" />' +
+      '<rect x="44" y="56" width="8" height="12" fill="#EF4444" rx="1" />' +
+      '<rect x="42" y="58" width="12" height="8" fill="#EF4444" rx="1" />' +
+      '<text x="86" y="61" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#0F766E" text-anchor="middle">ЛЕДЕНЦЫ</text>' +
+      '<text x="86" y="70" font-family="Consolas, monospace" font-weight="bold" font-size="5.8" fill="#115E59" text-anchor="middle">ОТ БОЛИ В ГОРЛЕ</text>' +
+      '<circle cx="60" cy="96" r="10" fill="#FDE047" stroke="#FFF" stroke-width="2" />' +
+      '<circle cx="80" cy="96" r="10" fill="#4ADE80" stroke="#FFF" stroke-width="2" />' +
+      '<circle cx="100" cy="96" r="10" fill="#FDE047" stroke="#FFF" stroke-width="2" />' +
+      '<circle cx="70" cy="118" r="10" fill="#4ADE80" stroke="#FFF" stroke-width="2" />' +
+      '<circle cx="90" cy="118" r="10" fill="#FDE047" stroke="#FFF" stroke-width="2" />' +
+    '</g>';
+
+  // L13.3: Gummy Vitamins Bears
+  PRODUCTS['gummy_vitamins'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="38" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="52" y="34" width="56" height="14" rx="4" fill="#F59E0B" />' +
+      '<rect x="46" y="48" width="68" height="92" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2" />' +
+      '<rect x="48" y="62" width="64" height="44" fill="#7C3AED" />' +
+      '<text x="80" y="77" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#FDE047" text-anchor="middle">ВИТАМИШКИ</text>' +
+      '<text x="80" y="88" font-family="Consolas, monospace" font-size="6" fill="#FFF" text-anchor="middle">МАРМЕЛАД</text>' +
+      '<circle cx="64" cy="122" r="7" fill="#EF4444" />' +
+      '<circle cx="60" cy="115" r="3" fill="#EF4444" />' +
+      '<circle cx="68" cy="115" r="3" fill="#EF4444" />' +
+      '<circle cx="80" cy="122" r="7" fill="#F59E0B" />' +
+      '<circle cx="76" cy="115" r="3" fill="#F59E0B" />' +
+      '<circle cx="84" cy="115" r="3" fill="#F59E0B" />' +
+      '<circle cx="96" cy="122" r="7" fill="#22C55E" />' +
+      '<circle cx="92" cy="115" r="3" fill="#22C55E" />' +
+      '<circle cx="100" cy="115" r="3" fill="#22C55E" />' +
+    '</g>';
+
+  // L13.4: Effervescent Vitamin C
+  PRODUCTS['effervescent_vit_c'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="38" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="40" y="34" width="38" height="106" rx="4" fill="#EA580C" stroke="#FED7AA" stroke-width="1.5" />' +
+      '<rect x="38" y="24" width="42" height="12" rx="3" fill="#FFF" stroke="#CBD5E1" stroke-width="1" />' +
+      '<circle cx="59" cy="64" r="13" fill="#FFF" />' +
+      '<text x="59" y="69" font-family="Segoe UI, sans-serif" font-weight="900" font-size="13" fill="#EA580C" text-anchor="middle">C</text>' +
+      '<text x="59" y="92" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="5.5" fill="#FFF" text-anchor="middle">ВИТАМИН C</text>' +
+      '<text x="59" y="102" font-family="Consolas, monospace" font-size="5" fill="#FEF08A" text-anchor="middle">ШИПУЧИЙ</text>' +
+      '<polygon points="84,78 122,78 116,140 90,140" fill="#FB923C" opacity="0.85" stroke="#E2E8F0" stroke-width="1.5" />' +
+      '<circle cx="98" cy="126" r="4" fill="#FEF08A" />' +
+      '<circle cx="104" cy="108" r="2" fill="#FFF" />' +
+      '<circle cx="96" cy="96" r="2" fill="#FFF" />' +
+      '<circle cx="108" cy="90" r="2.5" fill="#FFF" />' +
+    '</g>';
+
+  // L13.5: Cold & Flu Sachet 15g
+  PRODUCTS['cold_flu_sachet'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="42" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="38" y="36" width="84" height="106" rx="6" fill="#0284C7" stroke="#BAE6FD" stroke-width="2" />' +
+      '<rect x="44" y="46" width="72" height="32" rx="4" fill="#FFF" />' +
+      '<rect x="50" y="54" width="6" height="16" fill="#EF4444" rx="1" />' +
+      '<rect x="45" y="59" width="16" height="6" fill="#EF4444" rx="1" />' +
+      '<text x="88" y="61" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.8" fill="#0369A1" text-anchor="middle">ОТ ПРОСТУДЫ</text>' +
+      '<text x="88" y="71" font-family="Consolas, monospace" font-weight="bold" font-size="6" fill="#DC2626" text-anchor="middle">И ГРИППА</text>' +
+      '<circle cx="80" cy="102" r="14" fill="#FDE047" />' +
+      '<rect x="46" y="122" width="68" height="14" rx="2" fill="#0F172A" />' +
+      '<text x="80" y="132" font-family="Consolas, monospace" font-weight="bold" font-size="6" fill="#FEF08A" text-anchor="middle">ПОРОШОК • 15 Г</text>' +
+    '</g>';
+
+  // L14.2: Coleslaw Salad
+  PRODUCTS['coleslaw_salad'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="146" rx="42" ry="7" fill="#000" opacity="0.3" />' +
+      '<ellipse cx="80" cy="70" rx="34" ry="18" fill="#86EFAC" stroke="#22C55E" stroke-width="1.5" />' +
+      '<path d="M58 68 Q70 58 82 68" stroke="#A855F7" stroke-width="3" fill="none" stroke-linecap="round" />' +
+      '<path d="M74 74 Q88 64 100 72" stroke="#F97316" stroke-width="3" fill="none" stroke-linecap="round" />' +
+      '<path d="M62 76 Q76 70 86 78" stroke="#FFFBEB" stroke-width="2.5" fill="none" stroke-linecap="round" />' +
+      '<polygon points="42,74 118,74 104,136 56,136" fill="#FFF" stroke="#CBD5E1" stroke-width="2" />' +
+      '<rect x="52" y="92" width="56" height="30" rx="4" fill="#15803D" />' +
+      '<text x="80" y="105" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#FFF" text-anchor="middle">КОУЛ-СЛОУ</text>' +
+      '<text x="80" y="116" font-family="Consolas, monospace" font-size="6" fill="#FEF08A" text-anchor="middle">САЛАТ 150 Г</text>' +
+    '</g>';
+
+  // L14.3: Crispy BBQ Chicken Wings
+  PRODUCTS['bbq_chicken_wings'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="146" rx="46" ry="7" fill="#000" opacity="0.3" />' +
+      '<polygon points="40,94 120,94 108,138 52,138" fill="#991B1B" stroke="#F87171" stroke-width="2" />' +
+      '<ellipse cx="64" cy="78" rx="18" ry="11" fill="#78350F" stroke="#451A03" stroke-width="2" transform="rotate(-25 64 78)" />' +
+      '<ellipse cx="94" cy="76" rx="18" ry="11" fill="#92400E" stroke="#451A03" stroke-width="2" transform="rotate(20 94 76)" />' +
+      '<ellipse cx="80" cy="88" rx="18" ry="11" fill="#B45309" stroke="#451A03" stroke-width="2" />' +
+      '<ellipse cx="62" cy="74" rx="6" ry="2.5" fill="#FDE047" opacity="0.6" transform="rotate(-25 62 74)" />' +
+      '<ellipse cx="80" cy="84" rx="7" ry="2.5" fill="#FDE047" opacity="0.6" />' +
+      '<text x="80" y="114" font-family="Segoe UI, sans-serif" font-weight="900" font-size="8" fill="#FFF" text-anchor="middle">КРЫЛЬЯ BBQ</text>' +
+      '<text x="80" y="126" font-family="Consolas, monospace" font-size="6" fill="#FDE047" text-anchor="middle">В ГЛАЗУРИ</text>' +
+    '</g>';
+
+  // L14.4: Caesar Salad Dressing Cup (Packaged)
+  PRODUCTS['caesar_dressing_cup'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="142" rx="44" ry="8" fill="#000" opacity="0.3" />' +
+      '<polygon points="36,64 124,64 110,132 50,132" fill="#FEF9C3" stroke="#EAB308" stroke-width="2" />' +
+      '<ellipse cx="80" cy="64" rx="44" ry="12" fill="#FFFBEB" stroke="#CA8A04" stroke-width="2" />' +
+      '<circle cx="72" cy="62" r="2" fill="#16A34A" />' +
+      '<circle cx="88" cy="66" r="2" fill="#16A34A" />' +
+      '<circle cx="80" cy="64" r="1.5" fill="#334155" />' +
+      '<rect x="48" y="86" width="64" height="32" rx="4" fill="#1E293B" />' +
+      '<text x="80" y="100" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7" fill="#FDE047" text-anchor="middle">СОУС ЦЕЗАРЬ</text>' +
+      '<text x="80" y="111" font-family="Consolas, monospace" font-size="5.5" fill="#FFF" text-anchor="middle">ФАСОВАННЫЙ 50Г</text>' +
+    '</g>';
+
+  // L14.5: Grilled Beef Patty
+  PRODUCTS['grilled_beef_patty'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="136" rx="48" ry="10" fill="#000" opacity="0.35" />' +
+      '<ellipse cx="80" cy="96" rx="46" ry="22" fill="#451A03" stroke="#290E02" stroke-width="2" />' +
+      '<ellipse cx="80" cy="84" rx="46" ry="20" fill="#78350F" stroke="#451A03" stroke-width="2" />' +
+      '<line x1="50" y1="78" x2="72" y2="94" stroke="#290E02" stroke-width="3.5" stroke-linecap="round" />' +
+      '<line x1="68" y1="70" x2="92" y2="90" stroke="#290E02" stroke-width="3.5" stroke-linecap="round" />' +
+      '<line x1="88" y1="72" x2="108" y2="86" stroke="#290E02" stroke-width="3.5" stroke-linecap="round" />' +
+      '<rect x="38" y="114" width="84" height="22" rx="4" fill="#1E293B" />' +
+      '<text x="80" y="128" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7" fill="#FEF08A" text-anchor="middle">КОТЛЕТА НА ГРИЛЕ</text>' +
+    '</g>';
+
+  // L14.5: Fried Cherry Pie
+  PRODUCTS['fried_cherry_pie'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="144" rx="44" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="44" y="66" width="72" height="72" rx="6" fill="#DC2626" stroke="#FCA5A5" stroke-width="2" />' +
+      '<rect x="52" y="34" width="56" height="44" rx="8" fill="#F59E0B" stroke="#B45309" stroke-width="2" />' +
+      '<rect x="64" y="46" width="12" height="5" rx="2" fill="#881337" />' +
+      '<rect x="84" y="46" width="12" height="5" rx="2" fill="#881337" />' +
+      '<rect x="74" y="56" width="12" height="5" rx="2" fill="#881337" />' +
+      '<text x="80" y="96" font-family="Segoe UI, sans-serif" font-weight="900" font-size="8" fill="#FFF" text-anchor="middle">ПИРОЖОК</text>' +
+      '<text x="80" y="109" font-family="Consolas, monospace" font-weight="bold" font-size="6.8" fill="#FEF08A" text-anchor="middle">С ВИШНЕЙ</text>' +
+    '</g>';
+
+  // L14.5: BBQ Dip Cup
+  PRODUCTS['bbq_dip_cup'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="140" rx="44" ry="8" fill="#000" opacity="0.3" />' +
+      '<polygon points="36,66 124,66 110,130 50,130" fill="#1E293B" stroke="#64748B" stroke-width="2" />' +
+      '<ellipse cx="80" cy="66" rx="44" ry="12" fill="#451A03" stroke="#D97706" stroke-width="2" />' +
+      '<rect x="48" y="88" width="64" height="30" rx="4" fill="#78350F" />' +
+      '<text x="80" y="101" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7" fill="#FDE047" text-anchor="middle">ДИП-СОУС</text>' +
+      '<text x="80" y="112" font-family="Consolas, monospace" font-weight="bold" font-size="7" fill="#FFF" text-anchor="middle">БАРБЕКЮ</text>' +
+    '</g>';
+
+  // L15.4: 4 Sugars with Glycemic Index
+  PRODUCTS['fructose_pack'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="40" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="44" y="40" width="72" height="102" rx="8" fill="#059669" stroke="#6EE7B7" stroke-width="2" />' +
+      '<circle cx="72" cy="70" r="10" fill="#EF4444" />' +
+      '<circle cx="88" cy="72" r="9" fill="#F59E0B" />' +
+      '<rect x="48" y="88" width="64" height="44" rx="4" fill="#ECFDF5" />' +
+      '<text x="80" y="102" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#065F46" text-anchor="middle">ФРУКТОЗА</text>' +
+      '<text x="80" y="113" font-family="Consolas, monospace" font-size="5.5" fill="#047857" text-anchor="middle">КРИСТАЛЛЫ</text>' +
+      '<rect x="56" y="118" width="48" height="11" rx="2" fill="#047857" />' +
+      '<text x="80" y="126" font-family="Consolas, monospace" font-weight="bold" font-size="6.5" fill="#FFF" text-anchor="middle">ГИ ~20</text>' +
+    '</g>';
+
+  PRODUCTS['white_sugar_pack'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="40" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="44" y="40" width="72" height="102" rx="6" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2" />' +
+      '<rect x="64" y="54" width="16" height="16" rx="2" fill="#FFF" stroke="#CBD5E1" stroke-width="1.5" />' +
+      '<rect x="82" y="58" width="16" height="16" rx="2" fill="#FFF" stroke="#CBD5E1" stroke-width="1.5" />' +
+      '<rect x="48" y="86" width="64" height="46" rx="4" fill="#0284C7" />' +
+      '<text x="80" y="100" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7" fill="#FFF" text-anchor="middle">БЕЛЫЙ САХАР</text>' +
+      '<text x="80" y="111" font-family="Consolas, monospace" font-size="5.5" fill="#BAE6FD" text-anchor="middle">САХАРОЗА</text>' +
+      '<rect x="56" y="117" width="48" height="11" rx="2" fill="#0F172A" />' +
+      '<text x="80" y="125" font-family="Consolas, monospace" font-weight="bold" font-size="6.5" fill="#FDE047" text-anchor="middle">ГИ ~65</text>' +
+    '</g>';
+
+  PRODUCTS['maltodextrin_pack'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="40" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="46" y="34" width="68" height="12" rx="3" fill="#475569" />' +
+      '<rect x="44" y="46" width="72" height="96" rx="6" fill="#7C3AED" stroke="#C4B5FD" stroke-width="2" />' +
+      '<path d="M56 78 Q80 54 104 78 Z" fill="#F8FAFC" />' +
+      '<rect x="48" y="84" width="64" height="48" rx="4" fill="#1E1B4B" />' +
+      '<text x="80" y="98" font-family="Segoe UI, sans-serif" font-weight="900" font-size="6.5" fill="#FFF" text-anchor="middle">МАЛЬТОДЕКСТРИН</text>' +
+      '<text x="80" y="109" font-family="Consolas, monospace" font-size="5.5" fill="#C4B5FD" text-anchor="middle">ПРОМЫШЛЕННЫЙ</text>' +
+      '<rect x="54" y="115" width="52" height="12" rx="2" fill="#DC2626" />' +
+      '<text x="80" y="124" font-family="Consolas, monospace" font-weight="bold" font-size="6.5" fill="#FEF08A" text-anchor="middle">ГИ ~105-110</text>' +
+    '</g>';
+
+  PRODUCTS['lactose_pack'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="40" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="44" y="40" width="72" height="102" rx="8" fill="#38BDF8" stroke="#BAE6FD" stroke-width="2" />' +
+      '<path d="M80 50 C88 62 94 70 94 76 C94 84 88 88 80 88 C72 88 66 84 66 76 C66 70 72 62 80 50 Z" fill="#FFF" />' +
+      '<rect x="48" y="92" width="64" height="42" rx="4" fill="#0369A1" />' +
+      '<text x="80" y="105" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7.5" fill="#FFF" text-anchor="middle">ЛАКТОЗА</text>' +
+      '<text x="80" y="115" font-family="Consolas, monospace" font-size="5.3" fill="#BAE6FD" text-anchor="middle">МОЛОЧНЫЙ САХАР</text>' +
+      '<rect x="56" y="120" width="48" height="11" rx="2" fill="#0F172A" />' +
+      '<text x="80" y="128" font-family="Consolas, monospace" font-weight="bold" font-size="6.5" fill="#86EFAC" text-anchor="middle">ГИ ~46</text>' +
+    '</g>';
+
+  // L15.5: Ingredients Label & Magnifier
+  PRODUCTS['diploma'] =
+    COMMON_DEFS +
+    '<g class="product-body">' +
+      '<ellipse cx="80" cy="148" rx="42" ry="7" fill="#000" opacity="0.3" />' +
+      '<rect x="42" y="34" width="76" height="106" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-width="2" />' +
+      '<rect x="48" y="42" width="64" height="16" rx="2" fill="#F59E0B" />' +
+      '<text x="80" y="53" font-family="Segoe UI, sans-serif" font-weight="900" font-size="7" fill="#0F172A" text-anchor="middle">СОСТАВ (ЭТИКЕТКА)</text>' +
+      '<rect x="50" y="66" width="60" height="6" rx="2" fill="#EF4444" />' +
+      '<rect x="50" y="78" width="48" height="6" rx="2" fill="#F59E0B" />' +
+      '<rect x="50" y="90" width="36" height="6" rx="2" fill="#38BDF8" />' +
+      '<rect x="50" y="102" width="24" height="6" rx="2" fill="#94A3B8" />' +
+      '<circle cx="96" cy="108" r="14" fill="#1E293B" stroke="#38BDF8" stroke-width="3" />' +
+      '<line x1="106" y1="118" x2="116" y2="128" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" />' +
+      '<text x="96" y="112" font-family="Consolas, monospace" font-weight="bold" font-size="9" fill="#FDE047" text-anchor="middle">%</text>' +
+    '</g>';
+
   // Vibrant supermarket product fallback SVG
   var GENERIC_PRODUCT_SVG = 
     COMMON_DEFS +
@@ -1586,6 +2384,7 @@ PRODUCTS['lemon_sauce'] =
     'choco_balls': 'chocolate_puffs',
     'chocolate_puffs': 'chocolate_puffs',
     'chocolate_balls': 'chocolate_puffs',
+    'chocolate_cereal_balls': 'chocolate_puffs',
     'шоколадные шарики': 'chocolate_puffs',
 
     // Level 3: Snacks
@@ -1606,6 +2405,7 @@ PRODUCTS['lemon_sauce'] =
     'l3_q3': 'chocolate_milk',
     'choco_milk': 'chocolate_milk',
     'chocolate_milk': 'chocolate_milk',
+    'chocolate_milk_carton': 'chocolate_milk',
     'шоколадное молоко': 'chocolate_milk',
 
     'l3_q4': 'vanilla_waffles',
@@ -1902,7 +2702,7 @@ PRODUCTS['lemon_sauce'] =
 
     // 2. Keyword/Semantic Stemming
     var stems = [
-      { rx: /soda|газиров|кола|cola/i, target: 'soda_bottle' },
+      { rx: /(?:^|[^a-z])(?:soda|cola)(?:$|[^a-z])|газиров|(?:^|[^а-яё])кола(?:$|[^а-яё])/i, target: 'soda_bottle' },
       { rx: /вишн.*сок|cherry.*juice/i, target: 'cherry_juice' },
       { rx: /сок|juice/i, target: 'cherry_juice' },
       { rx: /чай|tea/i, target: 'iced_tea' },
